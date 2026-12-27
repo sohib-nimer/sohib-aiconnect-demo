@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sohib Nimer — AI Connect Demo</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #0f172a; color: #f8fafc; }
+    main { max-width: 760px; margin: 0 auto; padding: 64px 24px; }
+    h1 { font-size: 40px; margin-bottom: 12px; }
+    p { color: #cbd5e1; line-height: 1.7; font-size: 18px; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; margin-top: 32px; }
+    a { color: #38bdf8; }
+  </style>
+  <!-- Replace tpk_YOUR_SITE_KEY with a public TensorPass site key for your domain. -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" data-site-key="tpk_YOUR_SITE_KEY" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Hi, I'm Sohib Nimer</h1>
+    <p>Full-stack developer from Amman, Jordan — React, TypeScript, Node.js and ASP.NET Core. This small demo adds an AI chat to a static page with TensorPass AI Connect, so answers run on the visitor's own AI account instead of a site API key.</p>
+    <div class="card">
+      <h2>Try the AI assistant</h2>
+      <p>Use the chat popup to ask about my skills, experience, or projects.</p>
+      <p>Portfolio: <a href="https://sohib-nimer.vercel.app">sohib-nimer.vercel.app</a></p>
+    </div>
+  </main>
+  <aiconnect-chat variant="popup" system="You answer questions about Sohib Nimer, a full-stack developer from Amman, Jordan. His stack is React, Vue.js, TypeScript, Node.js, ASP.NET Core, SQL Server, MySQL, MongoDB and PostgreSQL. He has 2+ years of experience, currently at ImageTechnologies (ITEC), previously at CSC Beyond. Keep answers short and professional."></aiconnect-chat>
+</body>
+</html>
